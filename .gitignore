@@ -40,3 +40,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# temporary logs & test artifacts
+*.log
+*.log.*
+test-results/
+playwright-report/
+blob-report/
+scratch/
+
+# OS-generated clutter
+Thumbs.db
+ehthumbs.db
